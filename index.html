@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="IlluStudio - 6migi 작가의 캐릭터와 패턴 일러스트 굿즈 공식 스토어. 스티커, 의류, 폰케이스 등 다양한 굿즈를 만나보세요.">
+    <meta name="keywords" content="일러스트, 굿즈, 캐릭터, 패턴, 스티커, 의류, 폰케이스, IlluStudio, 6migi">
+    <meta name="author" content="6migi - IlluStudio">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="IlluStudio - 6migi의 일러스트 굿즈 스토어">
+    <meta property="og:description" content="귀여운 캐릭터와 아름다운 패턴의 일러스트 굿즈를 만나보세요. 스티커, 의류, 폰케이스 등 다양한 상품을 제공합니다.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://illustudio.com">
+    <meta property="og:image" content="./images/og-image.jpg">
+    <meta property="og:site_name" content="IlluStudio">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="IlluStudio - 6migi의 일러스트 굿즈 스토어">
+    <meta name="twitter:description" content="귀여운 캐릭터와 아름다운 패턴의 일러스트 굿즈를 만나보세요.">
+    <meta name="twitter:image" content="./images/og-image.jpg">
+    
+    <title>IlluStudio - 6migi의 일러스트 굿즈 스토어</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="./images/favicon.ico">
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "IlluStudio",
+        "url": "https://illustudio.com",
+        "logo": "./images/logo.png",
+        "description": "6migi 작가의 캐릭터와 패턴 일러스트 굿즈 공식 스토어",
+        "founder": {
+            "@type": "Person",
+            "name": "6migi"
+        },
+        "sameAs": [
+            "https://instagram.com/6migi_studio",
+            "https://threads.net/@6migi_studio"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Language Toggle -->
+    <div class="language-toggle">
+        <button class="lang-btn active" data-lang="ko">한국어</button>
+        <button class="lang-btn" data-lang="en">English</button>
+    </div>
+    
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <img src="./images/logo.png" alt="IlluStudio Logo" class="logo">
+                <span class="brand-name">IlluStudio</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#new-drops" data-ko="신상품" data-en="New Drops">신상품</a>
+                <a href="#bestsellers" data-ko="베스트셀러" data-en="Bestsellers">베스트셀러</a>
+                <a href="#portfolio" data-ko="포트폴리오" data-en="Portfolio">포트폴리오</a>
+                <a href="#about" data-ko="작가소개" data-en="About">작가소개</a>
+                <a href="#contact" data-ko="문의" data-en="Contact">문의</a>
+            </div>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title" data-ko="일상을 특별하게 만드는 일러스트" data-en="Illustrations that make everyday special">일상을 특별하게 만드는 일러스트</h1>
+                <p class="hero-subtitle" data-ko="6migi 작가의 사랑스러운 캐릭터와 아름다운 패턴으로 당신의 일상에 특별함을 더해보세요." data-en="Add something special to your daily life with 6migi's lovely characters and beautiful patterns.">6migi 작가의 사랑스러운 캐릭터와 아름다운 패턴으로 당신의 일상에 특별함을 더해보세요.</p>
+                <div class="hero-buttons">
+                    <a href="#new-drops" class="btn btn-primary" data-ko="굿즈 보러가기" data-en="Shop Goods">굿즈 보러가기</a>
+                    <button class="btn btn-secondary newsletter-btn" data-ko="신규 드롭 알림받기" data-en="Get New Drop Alerts">신규 드롭 알림받기</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="./images/hero-illustration.jpg" alt="6migi's representative character illustration" loading="lazy">
+            </div>
+        </div>
+    </section>
+    
+    <!-- New Drops Section -->
+    <section id="new-drops" class="new-drops">
+        <div class="container">
+            <h2 class="section-title" data-ko="🌟 신상품" data-en="🌟 New Drops">🌟 신상품</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="./images/products/new-sticker-set.jpg" alt="Spring Character Sticker Set" loading="lazy">
+                        <div class="product-badge" data-ko="NEW" data-en="NEW">NEW</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" data-ko="봄맞이 캐릭터 스티커 세트" data-en="Spring Character Sticker Set">봄맞이 캐릭터 스티커 세트</h3>
+                        <p class="product-description" data-ko="봄의 따뜻함을 담은 귀여운 캐릭터들" data-en="Cute characters filled with spring warmth">봄의 따뜻함을 담은 귀여운 캐릭터들</p>
+                        <div class="product-price">₩8,500</div>
+                        <a href="https://smartstore.naver.com/illustudio/products/spring-stickers" class="btn btn-primary btn-small" target="_blank" data-ko="구매하기" data-en="Buy Now">구매하기</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="./images/products/pattern-tote.jpg" alt="Floral Pattern Tote Bag" loading="lazy">
+                        <div class="product-badge" data-ko="NEW" data-en="NEW">NEW</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" data-ko="플로럴 패턴 토트백" data-en="Floral Pattern Tote Bag">플로럴 패턴 토트백</h3>
+                        <p class="product-description" data-ko="일상 속 포인트가 되는 감각적인 패턴" data-en="Stylish pattern that becomes a point in daily life">일상 속 포인트가 되는 감각적인 패턴</p>
+                        <div class="product-price">₩25,000</div>
+                        <a href="https://marpple.shop/kr/6migi/products/floral-tote" class="btn btn-primary btn-small" target="_blank" data-ko="구매하기" data-en="Buy Now">구매하기</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="./images/products/character-phonecase.jpg" alt="Character Phone Case for iPhone" loading="lazy">
+                        <div class="product-badge" data-ko="NEW" data-en="NEW">NEW</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" data-ko="캐릭터 폰케이스 (아이폰)" data-en="Character Phone Case (iPhone)">캐릭터 폰케이스 (아이폰)</h3>
+                        <p class="product-description" data-ko="든든한 보호와 귀여움을 동시에" data-en="Reliable protection and cuteness at once">든든한 보호와 귀여움을 동시에</p>
+                        <div class="product-price">₩18,000</div>
+                        <a href="https://etsy.com/shop/IlluStudio/listing/character-phonecase" class="btn btn-primary btn-small" target="_blank" data-ko="구매하기" data-en="Buy Now">구매하기</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="./images/products/mini-pouch.jpg" alt="Mini Character Pouch" loading="lazy">
+                        <div class="product-badge" data-ko="LIMITED" data-en="LIMITED">LIMITED</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" data-ko="미니 캐릭터 파우치" data-en="Mini Character Pouch">미니 캐릭터 파우치</h3>
+                        <p class="product-description" data-ko="작지만 실용적인 미니 파우치" data-en="Small but practical mini pouch">작지만 실용적인 미니 파우치</p>
+                        <div class="product-price">₩12,000</div>
+                        <a href="https://smartstore.naver.com/illustudio/products/mini-pouch" class="btn btn-primary btn-small" target="_blank" data-ko="구매하기" data-en="Buy Now">구매하기</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Bestsellers Section -->
+    <section id="bestsellers" class="bestsellers">
+        <div class="container">
+            <h2 class="section-title" data-ko="💖 베스트셀러" data-en="💖 Bestsellers">💖 베스트셀러</h2>
+            <div class="category-tabs">
+                <button class="tab-btn active" data-category="stickers" data-ko="스티커" data-en="Stickers">스티커</button>
+                <button class="tab-btn" data-category="apparel" data-ko="의류" data-en="Apparel">의류</button>
+                <button class="tab-btn" data-category="accessories" data-ko="폰케이스" data-en="Phone Cases">폰케이스</button>
+            </div>
+            
+            <div class="tab-content active" data-category="stickers">
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./images/products/emotion-stickers.jpg" alt="Emotion Character Stickers" loading="lazy">
+                            <div class="product-badge bestseller" data-ko="BEST" data-en="BEST">BEST</div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name" data-ko="감정 캐릭터 스티커팩" data-en="Emotion Character Sticker Pack">감정 캐릭터 스티커팩</h3>
+                            <p class="product-description" data-ko="다양한 감정을 표현하는 귀여운 캐릭터들" data-en="Cute characters expressing various emotions">다양한 감정을 표현하는 귀여운 캐릭터들</p>
+                            <div class="product-price">₩7,500</div>
+                            <a href="https://smartstore.naver.com/illustudio/products/emotion-stickers" class="btn btn-primary btn-small" target="_blank" data-ko="구매하기" data-en="Buy Now">구매하기</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./images/products/season-stickers.jpg" alt="Four Seasons Sticker Set" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name" data-ko="사계절 스티커 세트" data-en="Four Seasons Sticker Set">사계절 스티커 세트</h3>
+                            <p class="product-description" data-ko="사계절의 아름다움을 담은 스티커" data-en="Stickers capturing the beauty of four seasons">사계절의 아름다움을 담은 스티커</p>
+                            <div class="product-price">₩9,000</div>
+                            <a href="https://smartstore.naver.com/illustudio/products/season-stickers" class="btn btn-primary btn-small" target="_blank" data-ko="구매하기" data-en="Buy Now">구매하기</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./images/products/food-stickers.jpg" alt="Cute Food Character Stickers" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name" data-ko="음식 캐릭터 스티커" data-en="Cute Food Character Stickers">음식 캐릭터 스티커</h3>
+                            <p class="product-description" data-ko="맛있어 보이는 귀여운 음식 친구들" data-en="Cute food friends that look delicious">맛있어 보이는 귀여운 음식 친구들</p>
+                            <div class="product-price">₩6,500</div>
+                            <a href="https://smartstore.naver.com/illustudio/products/food-stickers" class="btn btn-primary btn-small" target="_blank" data-ko="구매하기" data-en="Buy Now">구매하기</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./images/products/hologram-stickers.jpg" alt="Hologram Character Stickers" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name" data-ko="홀로그램 캐릭터 스티커" data-en="Hologram Character Stickers">홀로그램 캐릭터 스티커</h3>
+                            <p class="product-description" data-ko="반짝이는 특별한 홀로그램 효과" data-en="Special sparkling hologram effect">반짝이는 특별한 홀로그램 효과</p>
+                            <div class="product-price">₩11,000</div>
+                            <a href="https://smartstore.naver.com/illustudio/products/hologram-stickers" class="btn btn-primary btn-small" target="_blank" data-ko="구매하기" data-en="Buy Now">구매하기</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" data-category="apparel">
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./images/products/character-tshirt.jpg" alt="Character Print T-shirt" loading="lazy">
+                            <div class="product-badge bestseller" data-ko="BEST" data-en="BEST">BEST</div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name" data-ko="캐릭터 프린트 티셔츠" data-en="Character Print T-shirt">캐릭터 프린트 티셔츠</h3>
+                            <p class="product-description" data-ko="편안한 착용감의 100% 코튼 티셔츠" data-en="100% cotton t-shirt with comfortable fit">편안한 착용감의 100% 코튼 티셔츠</p>
+                            <div class="product-price">₩28,000</div>
+                            <a href="https://marpple.shop/kr/6migi/products/character-tshirt" class="btn btn-primary btn-small" target="_blank" data-ko="구매하기" data-en="Buy Now">구매하기</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./images/products/hoodie.jpg" alt="Character Hoodie" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name" data-ko="캐릭터 후드티" data-en="Character Hoodie">캐릭터 후드티</h3>
+                            <p class="product-description" data-ko="따뜻하고 포근한 기모 안감 후드티" data-en="Warm and cozy fleece-lined hoodie">따뜻하고 포근한 기모 안감 후드티</p>
+                            <div class="product-price">₩45,000</div>
+                            <a href="https://marpple.shop/kr/6migi/products/character-hoodie" class="btn btn-primary btn-small" target="_blank" data-ko="구매하기" data-en="Buy Now">구매하기</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./images/products/sweatshirt.jpg" alt="Pattern Sweatshirt" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name" data-ko="패턴 맨투맨" data-en="Pattern Sweatshirt">패턴 맨투맨</h3>
+                            <p class="product-description" data-ko="세련된 패턴이 돋보이는 맨투맨" data-en="Sweatshirt with stylish pattern">세련된 패턴이 돋보이는 맨투맨</p>
+                            <div class="product-price">₩38,000</div>
+                            <a href="https://marpple.shop/kr/6migi/products/pattern-sweatshirt" class="btn btn-primary btn-small" target="_blank" data-ko="구매하기" data-en="Buy Now">구매하기</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./images/products/bucket-hat.jpg" alt="Character Bucket Hat" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name" data-ko="캐릭터 버킷햇" data-en="Character Bucket Hat">캐릭터 버킷햇</h3>
+                            <p class="product-description" data-ko="자외선 차단과 스타일을 동시에" data-en="UV protection and style at the same time">자외선 차단과 스타일을 동시에</p>
+                            <div class="product-price">₩22,000</div>
+                            <a href="https://marpple.shop/kr/6migi/products/bucket-hat" class="btn btn-primary btn-small" target="_blank" data-ko="구매하기" data-en="Buy Now">구매하기</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" data-category="accessories">
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./images/products/iphone-case-clear.jpg" alt="Clear iPhone Case with Character" loading="lazy">
+                            <div class="product-badge bestseller" data-ko="BEST" data-en="BEST">BEST</div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name" data-ko="클리어 아이폰 케이스" data-en="Clear iPhone Case">클리어 아이폰 케이스</h3>
+                            <p class="product-description" data-ko="투명한 케이스에 포인트 캐릭터" data-en="Point character on transparent case">투명한 케이스에 포인트 캐릭터</p>
+                            <div class="product-price">₩16,000</div>
+                            <a href="https://etsy.com/shop/IlluStudio/listing/clear-iphone-case" class="btn btn-primary btn-small" target="_blank" data-ko="구매하기" data-en="Buy Now">구매하기</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./images/products/samsung-case.jpg" alt="Samsung Galaxy Case" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name" data-ko="갤럭시 캐릭터 케이스" data-en="Galaxy Character Case">갤럭시 캐릭터 케이스</h3>
+                            <p class="product-description" data-ko="갤럭시 전용 실리콘 케이스" data-en="Galaxy exclusive silicone case">갤럭시 전용 실리콘 케이스</p>
+                            <div class="product-price">₿17,500</div>
+                            <a href="https://etsy.com/shop/IlluStudio/listing/galaxy-case" class="btn btn-primary btn-small" target="_blank" data-ko="구매하기" data-en="Buy Now">구매하기</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./images/products/magsafe-case.jpg" alt="MagSafe Compatible iPhone Case" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name" data-ko="맥세이프 호환 케이스" data-en="MagSafe Compatible Case">맥세이프 호환 케이스</h3>
+                            <p class="product-description" data-ko="무선충전 가능한 맥세이프 케이스" data-en="Wireless charging capable MagSafe case">무선충전 가능한 맥세이프 케이스</p>
+                            <div class="product-price">₩21,000</div>
+                            <a href="https://etsy.com/shop/IlluStudio/listing/magsafe-case" class="btn btn-primary btn-small" target="_blank" data-ko="구매하기" data-en="Buy Now">구매하기</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="./images/products/grip-stand.jpg" alt="Character Phone Grip Stand" loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name" data-ko="캐릭터 폰 그립 스탠드" data-en="Character Phone Grip Stand">캐릭터 폰 그립 스탠드</h3>
+                            <p class="product-description" data-ko="그립과 스탠드 기능을 한번에" data-en="Grip and stand function in one">그립과 스탠드 기능을 한번에</p>
+                            <div class="product-price">₩8,500</div>
+                            <a href="https://etsy.com/shop/IlluStudio/listing/grip-stand" class="btn btn-primary btn-small" target="_blank" data-ko="구매하기" data-en="Buy Now">구매하기</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title" data-ko="🎨 포트폴리오" data-en="🎨 Portfolio">🎨 포트폴리오</h2>
+            
+            <div class="portfolio-categories">
+                <button class="portfolio-tab active" data-category="characters" data-ko="캐릭터" data-en="Characters">캐릭터</button>
+                <button class="portfolio-tab" data-category="patterns" data-ko="패턴" data-en="Patterns">패턴</button>
+                <button class="portfolio-tab" data-category="commissions" data-ko="커미션" data-en="Commissions">커미션</button>
+            </div>
+            
+            <div class="portfolio-grid active" data-category="characters">
+                <div class="portfolio-item" data-image="./images/portfolio/character-1.jpg">
+                    <img src="./images/portfolio/character-1-thumb.jpg" alt="Character illustration 1" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-image="./images/portfolio/character-2.jpg">
+                    <img src="./images/portfolio/character-2-thumb.jpg" alt="Character illustration 2" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-image="./images/portfolio/character-3.jpg">
+                    <img src="./images/portfolio/character-3-thumb.jpg" alt="Character illustration 3" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-image="./images/portfolio/character-4.jpg">
+                    <img src="./images/portfolio/character-4-thumb.jpg" alt="Character illustration 4" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-image="./images/portfolio/character-5.jpg">
+                    <img src="./images/portfolio/character-5-thumb.jpg" alt="Character illustration 5" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-image="./images/portfolio/character-6.jpg">
+                    <img src="./images/portfolio/character-6-thumb.jpg" alt="Character illustration 6" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="portfolio-grid" data-category="patterns">
+                <div class="portfolio-item" data-image="./images/portfolio/pattern-1.jpg">
+                    <img src="./images/portfolio/pattern-1-thumb.jpg" alt="Pattern design 1" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-image="./images/portfolio/pattern-2.jpg">
+                    <img src="./images/portfolio/pattern-2-thumb.jpg" alt="Pattern design 2" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-image="./images/portfolio/pattern-3.jpg">
+                    <img src="./images/portfolio/pattern-3-thumb.jpg" alt="Pattern design 3" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-image="./images/portfolio/pattern-4.jpg">
+                    <img src="./images/portfolio/pattern-4-thumb.jpg" alt="Pattern design 4" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-image="./images/portfolio/pattern-5.jpg">
+                    <img src="./images/portfolio/pattern-5-thumb.jpg" alt="Pattern design 5" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-image="./images/portfolio/pattern-6.jpg">
+                    <img src="./images/portfolio/pattern-6-thumb.jpg" alt="Pattern design 6" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="portfolio-grid" data-category="commissions">
+                <div class="portfolio-item" data-image="./images/portfolio/commission-1.jpg">
+                    <img src="./images/portfolio/commission-1-thumb.jpg" alt="Commission work 1" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-image="./images/portfolio/commission-2.jpg">
+                    <img src="./images/portfolio/commission-2-thumb.jpg" alt="Commission work 2" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-image="./images/portfolio/commission-3.jpg">
+                    <img src="./images/portfolio/commission-3-thumb.jpg" alt="Commission work 3" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-image="./images/portfolio/commission-4.jpg">
+                    <img src="./images/portfolio/commission-4-thumb.jpg" alt="Commission work 4" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title" data-ko="👩‍🎨 작가소개" data-en="👩‍🎨 About the Artist">👩‍🎨 작가소개</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 data-ko="안녕하세요, 6migi입니다!" data-en="Hello, I'm 6migi!">안녕하세요, 6migi입니다!</h3>
+                    <p data-ko="일상 속 작은 행복을 담은 캐릭터와 패턴을 그리는 일러스트레이터입니다. 따뜻하고 사랑스러운 그림으로 여러분의 하루에 특별한 순간을 선사하고 싶어요. 각각의 캐릭터들은 저만의 이야기와 감정을 담고 있습니다." data-en="I'm an illustrator who draws characters and patterns that capture small happiness in daily life. I want to bring special moments to your day with warm and lovely drawings. Each character contains my own story and emotions.">일상 속 작은 행복을 담은 캐릭터와 패턴을 그리는 일러스트레이터입니다. 따뜻하고 사랑스러운 그림으로 여러분의 하루에 특별한 순간을 선사하고 싶어요. 각각의 캐릭터들은 저만의 이야기와 감정을 담고 있습니다.</p>
+                </div>
+                <div class="about-image">
+                    <img src="./images/artist-photo.jpg" alt="6migi artist photo" loading="lazy">
+                </div>
+            </div>
+            
+            <div class="work-process">
+                <h3 data-ko="작업 과정" data-en="Work Process">작업 과정</h3>
+                <div class="process-steps">
+                    <div class="process-step">
+                        <div class="step-icon">
+                            <i class="fas fa-pencil-alt"></i>
+                        </div>
+                        <h4 data-ko="스케치" data-en="Sketch">스케치</h4>
+                        <p data-ko="아이디어를 구체화하여 연필로 초안을 그립니다" data-en="Conceptualize ideas and draw initial drafts with pencil">아이디어를 구체화하여 연필로 초안을 그립니다</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h4 data-ko="채색" data-en="Coloring">채색</h4>
+                        <p data-ko="디지털 도구로 생동감 있는 색상을 입힙니다" data-en="Add vibrant colors using digital tools">디지털 도구로 생동감 있는 색상을 입힙니다</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-icon">
+                            <i class="fas fa-print"></i>
+                        </div>
+                        <h4 data-ko="출력" data-en="Production">출력</h4>
+                        <p data-ko="최고 품질의 인쇄로 굿즈를 제작합니다" data-en="Create goods with the highest quality printing">최고 품질의 인쇄로 굿즈를 제작합니다</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2 data-ko="💌 뉴스레터 구독" data-en="💌 Newsletter Subscription">💌 뉴스레터 구독</h2>
+                <p data-ko="신작 출시 소식과 특별 할인 혜택을 가장 먼저 받아보세요!" data-en="Be the first to receive news about new releases and special discount benefits!">신작 출시 소식과 특별 할인 혜택을 가장 먼저 받아보세요!</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="이메일 주소를 입력해주세요" data-ko-placeholder="이메일 주소를 입력해주세요" data-en-placeholder="Enter your email address" required>
+                        <button type="submit" class="btn btn-primary" data-ko="구독하기" data-en="Subscribe">구독하기</button>
+                    </div>
+                    <div class="privacy-notice">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="privacy-agree" name="privacy-agree" required>
+                            <span class="checkmark"></span>
+                            <span data-ko="개인정보 수집 및 이용에 동의합니다." data-en="I agree to the collection and use of personal information.">개인정보 수집 및 이용에 동의합니다.</span>
+                        </label>
+                        <p class="privacy-text" data-ko="수집된 이메일은 뉴스레터 발송 목적으로만 사용되며, 언제든지 구독을 해지할 수 있습니다." data-en="Collected emails are used only for newsletter delivery purposes, and you can unsubscribe at any time.">수집된 이메일은 뉴스레터 발송 목적으로만 사용되며, 언제든지 구독을 해지할 수 있습니다.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Social Media Section -->
+    <section class="social-media">
+        <div class="container">
+            <h2 class="section-title" data-ko="📱 소셜 미디어" data-en="📱 Social Media">📱 소셜 미디어</h2>
+            <div class="social-content">
+                <div class="social-links">
+                    <a href="https://instagram.com/6migi_studio" target="_blank" class="social-link instagram">
+                        <i class="fab fa-instagram"></i>
+                        <span>@6migi_studio</span>
+                    </a>
+                    <a href="https://threads.net/@6migi_studio" target="_blank" class="social-link threads">
+                        <i class="fab fa-threads"></i>
+                        <span>@6migi_studio</span>
+                    </a>
+                </div>
+                
+                <div class="hashtags">
+                    <h3 data-ko="추천 해시태그" data-en="Recommended Hashtags">추천 해시태그</h3>
+                    <div class="hashtag-list">
+                        <span class="hashtag">#IlluStudio</span>
+                        <span class="hashtag">#6migi아트</span>
+                        <span class="hashtag">#캐릭터굿즈</span>
+                        <span class="hashtag">#일러스트스티커</span>
+                        <span class="hashtag">#귀여운굿즈</span>
+                    </div>
+                </div>
+                
+                <div class="instagram-feed">
+                    <h3 data-ko="최근 인스타그램 포스트" data-en="Recent Instagram Posts">최근 인스타그램 포스트</h3>
+                    <div class="instagram-grid">
+                        <div class="instagram-post">
+                            <img src="./images/instagram/post-1.jpg" alt="Instagram post 1" loading="lazy">
+                        </div>
+                        <div class="instagram-post">
+                            <img src="./images/instagram/post-2.jpg" alt="Instagram post 2" loading="lazy">
+                        </div>
+                        <div class="instagram-post">
+                            <img src="./images/instagram/post-3.jpg" alt="Instagram post 3" loading="lazy">
+                        </div>
+                        <div class="instagram-post">
+                            <img src="./images/instagram/post-4.jpg" alt="Instagram post 4" loading="lazy">
+                        </div>
+                        <div class="instagram-post">
+                            <img src="./images/instagram/post-5.jpg" alt="Instagram post 5" loading="lazy">
+                        </div>
+                        <div class="instagram-post">
+                            <img src="./images/instagram/post-6.jpg" alt="Instagram post 6" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title" data-ko="❓ 자주 묻는 질문" data-en="❓ FAQ">❓ 자주 묻는 질문</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3 data-ko="배송은 얼마나 걸리나요?" data-en="How long does shipping take?">배송은 얼마나 걸리나요?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-ko="국내 배송은 주문 후 2-3일, 해외 배송은 7-14일 정도 소요됩니다. 주문량이 많을 경우 1-2일 추가 지연될 수 있습니다." data-en="Domestic shipping takes 2-3 days after ordering, and international shipping takes 7-14 days. If there are many orders, there may be an additional 1-2 day delay.">국내 배송은 주문 후 2-3일, 해외 배송은 7-14일 정도 소요됩니다. 주문량이 많을 경우 1-2일 추가 지연될 수 있습니다.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3 data-ko="반품/교환이 가능한가요?" data-en="Are returns/exchanges possible?">반품/교환이 가능한가요?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-ko="상품 수령 후 7일 이내 미사용 상품에 한해 반품/교환이 가능합니다. 단순 변심으로 인한 반품 시 배송비는 고객 부담입니다." data-en="Returns/exchanges are possible within 7 days of receiving the product for unused items only. For returns due to simple change of mind, shipping costs are borne by the customer.">상품 수령 후 7일 이내 미사용 상품에 한해 반품/교환이 가능합니다. 단순 변심으로 인한 반품 시 배송비는 고객 부담입니다.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3 data-ko="커미션 작업은 어떻게 진행되나요?" data-en="How does commission work proceed?">커미션 작업은 어떻게 진행되나요?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-ko="이메일로 상담 → 견적서 발송 → 계약금 입금 → 스케치 확인 → 최종 완성본 전달 → 잔금 결제 순으로 진행됩니다. 작업 기간은 2-4주 소요됩니다." data-en="Email consultation → Quotation sent → Deposit payment → Sketch confirmation → Final completion delivery → Balance payment. Work period takes 2-4 weeks.">이메일로 상담 → 견적서 발송 → 계약금 입금 → 스케치 확인 → 최종 완성본 전달 → 잔금 결제 순으로 진행됩니다. 작업 기간은 2-4주 소요됩니다.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3 data-ko="상품 품질에 문제가 있다면?" data-en="What if there's a problem with product quality?">상품 품질에 문제가 있다면?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-ko="제품 불량이나 배송 중 손상된 경우 100% 무료 교환해드립니다. 상품 수령 즉시 사진과 함께 문의해주세요." data-en="In case of product defects or damage during shipping, we provide 100% free exchange. Please contact us immediately upon receiving the product with photos.">제품 불량이나 배송 중 손상된 경우 100% 무료 교환해드립니다. 상품 수령 즉시 사진과 함께 문의해주세요.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3 data-ko="재입고 예정인 상품이 있나요?" data-en="Are there any products scheduled for restock?">재입고 예정인 상품이 있나요?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-ko="품절된 인기 상품은 2-3주 내 재입고 예정입니다. 뉴스레터 구독하시면 재입고 알림을 가장 먼저 받으실 수 있어요!" data-en="Popular sold-out products are scheduled to be restocked within 2-3 weeks. Subscribe to our newsletter to be the first to receive restock notifications!">품절된 인기 상품은 2-3주 내 재입고 예정입니다. 뉴스레터 구독하시면 재입고 알림을 가장 먼저 받으실 수 있어요!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-ko="📧 문의하기" data-en="📧 Contact">📧 문의하기</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 data-ko="연락처 정보" data-en="Contact Information">연락처 정보</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong data-ko="이메일" data-en="Email">이메일</strong>
+                            <p>hello@illustudio.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <strong data-ko="응답 시간" data-en="Response Time">응답 시간</strong>
+                            <p data-ko="평일 24시간 이내" data-en="Within 24 hours on weekdays">평일 24시간 이내</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-instagram"></i>
+                        <div>
+                            <strong data-ko="인스타그램 DM" data-en="Instagram DM">인스타그램 DM</strong>
+                            <p>@6migi_studio</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <h3 data-ko="문의 폼" data-en="Contact Form">문의 폼</h3>
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name" data-ko="이름" data-en="Name">이름</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email" data-ko="이메일" data-en="Email">이메일</label>
+                                <input type="email" id="contact-email" name="email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject" data-ko="제목" data-en="Subject">제목</label>
+                            <select id="subject" name="subject" required>
+                                <option value="" data-ko="문의 유형을 선택해주세요" data-en="Please select inquiry type">문의 유형을 선택해주세요</option>
+                                <option value="product" data-ko="상품 문의" data-en="Product Inquiry">상품 문의</option>
+                                <option value="shipping" data-ko="배송 문의" data-en="Shipping Inquiry">배송 문의</option>
+                                <option value="return" data-ko="반품/교환" data-en="Return/Exchange">반품/교환</option>
+                                <option value="commission" data-ko="커미션 문의" data-en="Commission Inquiry">커미션 문의</option>
+                                <option value="collaboration" data-ko="협업 제안" data-en="Collaboration Proposal">협업 제안</option>
+                                <option value="other" data-ko="기타" data-en="Other">기타</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-ko="메시지" data-en="Message">메시지</label>
+                            <textarea id="message" name="message" rows="5" placeholder="자세한 문의 내용을 입력해주세요" data-ko-placeholder="자세한 문의 내용을 입력해주세요" data-en-placeholder="Please enter detailed inquiry" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" data-ko="메시지 보내기" data-en="Send Message">메시지 보내기</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="./images/logo.png" alt="IlluStudio Logo" class="footer-logo">
+                    <h3>IlluStudio</h3>
+                    <p data-ko="일상을 특별하게 만드는 일러스트" data-en="Illustrations that make everyday special">일상을 특별하게 만드는 일러스트</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4 data-ko="쇼핑" data-en="Shopping">쇼핑</h4>
+                        <ul>
+                            <li><a href="#new-drops" data-ko="신상품" data-en="New Drops">신상품</a></li>
+                            <li><a href="#bestsellers" data-ko="베스트셀러" data-en="Bestsellers">베스트셀러</a></li>
+                            <li><a href="https://smartstore.naver.com/illustudio" target="_blank" data-ko="네이버 스토어" data-en="Naver Store">네이버 스토어</a></li>
+                            <li><a href="https://etsy.com/shop/IlluStudio" target="_blank" data-ko="Etsy 스토어" data-en="Etsy Store">Etsy 스토어</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 data-ko="고객지원" data-en="Support">고객지원</h4>
+                        <ul>
+                            <li><a href="#faq" data-ko="자주 묻는 질문" data-en="FAQ">자주 묻는 질문</a></li>
+                            <li><a href="#contact" data-ko="문의하기" data-en="Contact">문의하기</a></li>
+                            <li><a href="#" data-ko="배송 정보" data-en="Shipping Info">배송 정보</a></li>
+                            <li><a href="#" data-ko="반품 정책" data-en="Return Policy">반품 정책</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 data-ko="소셜 미디어" data-en="Social Media">소셜 미디어</h4>
+                        <ul>
+                            <li><a href="https://instagram.com/6migi_studio" target="_blank" data-ko="인스타그램" data-en="Instagram">인스타그램</a></li>
+                            <li><a href="https://threads.net/@6migi_studio" target="_blank" data-ko="스레드" data-en="Threads">스레드</a></li>
+                            <li><a href="#newsletter" data-ko="뉴스레터" data-en="Newsletter">뉴스레터</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 IlluStudio by 6migi. <span data-ko="모든 권리 보유." data-en="All rights reserved.">모든 권리 보유.</span></p>
+                <div class="footer-legal">
+                    <a href="#" data-ko="개인정보처리방침" data-en="Privacy Policy">개인정보처리방침</a>
+                    <a href="#" data-ko="이용약관" data-en="Terms of Service">이용약관</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span class="close">&times;</span>
+            <img id="lightbox-image" src="" alt="Portfolio image">
+            <div class="lightbox-nav">
+                <button id="prev-btn" class="nav-btn"><i class="fas fa-chevron-left"></i></button>
+                <button id="next-btn" class="nav-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Success Modal -->
+    <div id="success-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <i class="fas fa-check-circle"></i>
+                <h3 id="modal-title">제목</h3>
+                <p id="modal-message">메시지</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" title="위로 가기">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+    
+    <!-- JavaScript -->
+    <script src="./js/main.js"></script>
+</body>
+</html>
